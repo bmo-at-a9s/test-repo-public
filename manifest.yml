@@ -1,0 +1,7 @@
+---
+applications:
+  - name: hello-world-app
+    command: echo "Hello World"
+    memory: 64M
+    instances: 1
+
